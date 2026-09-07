@@ -1,69 +1,25 @@
-# Building
+# Building on Windows x64
 
-## Requirements
+The active build uses MSVC x64 and Qt 6.8.3. Other operating systems and compilers are outside the current delivery scope. Use the repository's committed wrappers; the pinned dependency inventory and bootstrap route are the source of truth.
 
-| Component | Version used |
-| --- | --- |
-| Qt | 6.8.3 (6.6+ supported) |
-| CMake | 4.3.4 (3.16+ supported) |
-| Ninja | 1.12.0 |
-| Compiler | MSVC (Visual Studio 2022 or newer), GCC, or Clang with C++17 |
-| asciidoctor | 2.0.26 — only for the offline documentation target |
-
-Native dependencies are declared in [`vcpkg.json`](https://github.com/Ding-Ding-Projects/keepassxc/blob/develop/vcpkg.json): Botan 3, minizip, libqrencode, zlib, readline.
-
-## Dependencies
-
-```bash
-git clone --depth 1 https://github.com/microsoft/vcpkg.git "$HOME/vcpkg"
-"$HOME/vcpkg/bootstrap-vcpkg.sh" -disableMetrics
+```powershell
+.\download-dependencies.bat /s
+.\build.bat /s
+.\build-installer.bat /s -Version 2.8.13202
 ```
 
-> [!NOTE]
-> `vcpkg.json` pins a `builtin-baseline` commit. A `--depth 1` clone does not contain it, and manifest resolution fails with *"failed to `git show` versions/baseline.json"*. Fetch that one commit:
-> ```bash
-> git -C "$HOME/vcpkg" fetch --depth 1 origin <builtin-baseline>
-> ```
+The version above is an example local candidate. Choose the intended candidate version explicitly; never rename an old executable or package to claim a new version. These commands build and package, and do not authorize installation over an existing user installation.
 
-## Configure and build
+For external owned output directories, use `scripts/build-windows.ps1` or `scripts/build-squirrel.ps1` with their documented `BuildDirectory`, `StageDirectory` and `ArtifactDirectory` parameters. The wrappers require committed source, validate path ownership, preserve previous generations, stage the selected compiler's MSVC runtime DLLs, and bind the application version and file hashes to a provenance receipt.
 
-```bash
-cmake -B build -S . -G Ninja \
-  -DCMAKE_BUILD_TYPE=Release \
-  -DCMAKE_TOOLCHAIN_FILE="$HOME/vcpkg/scripts/buildsystems/vcpkg.cmake"
-cmake --build build --parallel
-```
+`-UseExistingStage` accepts only a stage whose recorded commit, version, inventory and executable match the requested candidate. It is not a way to relabel a previous build.
 
-On Windows, run from a Visual Studio developer shell and point CMake at Qt:
+A case-only difference in a cached compiler path is retained only after filesystem identity proof. A genuinely different compiler requires a new build directory. When invoking CMake directly from PowerShell, quote the complete version argument, for example `"-DOVERRIDE_VERSION=2.8.13202"`, and reconfigure for each candidate commit so generated provenance remains current.
 
-```bat
-cmake -B build -S . -G Ninja ^
-  -DCMAKE_TOOLCHAIN_FILE=%USERPROFILE%/vcpkg/scripts/buildsystems/vcpkg.cmake ^
-  -DVCPKG_TARGET_TRIPLET=x64-windows ^
-  -DCMAKE_PREFIX_PATH=C:/Qt/6.8.3/msvc2022_64
-```
+## Packaging and verification boundaries
 
-## Useful options
+The supported installer is genuine unsigned Squirrel.Windows: `Setup.exe`, `RELEASES`, a full `.nupkg`, and deltas when generated. Unknown Publisher or SmartScreen warnings may appear. Package hashes prove integrity agreement, not publisher authenticity.
 
-| Option | Default | Effect |
-| --- | --- | --- |
-| `KPXC_FEATURE_DOCS` | `ON` | Offline documentation; needs asciidoctor |
-| `KPXC_FEATURE_BROWSER` | `ON` | Browser integration **and passkeys** |
-| `WITH_TESTS` | `ON` | Build the test suite |
+Local package-byte validation and focused tests are separate from installation and update acceptance. Installation must use a disposable normal user or VM, with the supported headless route. Changing `LOCALAPPDATA` is not isolation, and a system-context install is not normal-user proof.
 
-Turn documentation off when asciidoctor is unavailable:
-
-```
--DKPXC_FEATURE_DOCS=OFF
-```
-
-## Tests
-
-```bash
-cmake --build build --target testpasskeys
-./build/tests/testpasskeys -o results.txt,txt
-```
-
-On Windows the test executables are built for the GUI subsystem, so stdout is detached — the exit code is the failure count, and `-o <file>,txt` gives the readable report.
-
-See [Passkeys](./Passkeys.md) for what the passkey suite covers.
+See the maintained [build scripts article](https://github.com/Ding-Ding-Projects/keepassxc/blob/main/docs/features/delivery/build-scripts.md), [packaging safety article](https://github.com/Ding-Ding-Projects/keepassxc/blob/main/docs/features/delivery/packaging-path-safety.md), and [current verification record](https://github.com/Ding-Ding-Projects/keepassxc/blob/main/docs/features/delivery/repair-verification-2026-09.md).
