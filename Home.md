@@ -4,6 +4,8 @@ A Windows-only fork of [KeePassXC](https://keepassxc.org) whose interface is bei
 
 ## Current verification
 
+The October database lifecycle repair is tracked in [issue #17](https://github.com/Ding-Ding-Projects/keepassxc/issues/17) and [discussion #18](https://github.com/Ding-Ding-Projects/keepassxc/discussions/18). Focused keyless-opening and Save As regressions have passed after their corresponding failures were reproduced. Packaged native creation, complete exit, relaunch and exact readback remain unverified. The [lifecycle record](https://github.com/Ding-Ding-Projects/keepassxc/blob/main/docs/features/delivery/database-lifecycle-repair.md) separates source, test and native acceptance evidence.
+
 Native compilation, focused update/title-bar/tab/GUI checks, and local unsigned Squirrel package-byte verification have passed at the exact candidates in the [repair verification record](https://github.com/Ding-Ding-Projects/keepassxc/blob/main/docs/features/delivery/repair-verification-2026-09.md). The updated [website](https://ding-ding-projects.github.io/keepassxc/) is published and displays release-derived download metadata.
 
 Actual drag gestures, an older installed version updating to the new version, and the full per-surface feature inventory remain incomplete. The latest inventory reports **1 of 172 rows green**. A published installer is not a substitute for those acceptance checks.
