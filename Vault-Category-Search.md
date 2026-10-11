@@ -24,6 +24,6 @@ Source regression cases cover tag selection preservation, independent folder tex
 
 ## Related
 
-- [Search bars and registry](../docs/features/search/search-bar-every-surface.md)
-- [Regex builder](../docs/features/search/regex-builder.md)
-- [Browser-style tabs](../docs/features/navigation/tabs.md)
+- [Search bars and registry](https://github.com/Ding-Ding-Projects/keepassxc/blob/main/docs/features/search/search-bar-every-surface.md)
+- [Regex builder](https://github.com/Ding-Ding-Projects/keepassxc/blob/main/docs/features/search/regex-builder.md)
+- [Browser-style tabs](https://github.com/Ding-Ding-Projects/keepassxc/blob/main/docs/features/navigation/tabs.md)
