@@ -97,6 +97,7 @@ executable provenance and cannot satisfy current packaged acceptance.
 | [Building](./Building.md) | Supported native build and unsigned packaging route |
 | [Material Design](./Material-Design.md) | Earlier interface design documentation, subject to current inventory limitations |
 | [Passkeys](./Passkeys.md) | Earlier passkey registration and saving documentation |
+| [Vault category search](./Vault-Category-Search.md) | Metadata-only entry search, folders, tabs, selected tags and detail labels; current native acceptance is pending |
 | [Current verification](https://github.com/Ding-Ding-Projects/keepassxc/blob/main/docs/features/delivery/repair-verification-2026-09.md) | Exact checks, package hashes and remaining acceptance |
 | [Native menu search](https://github.com/Ding-Ding-Projects/keepassxc/blob/main/docs/features/search/context-menu-search.md) | Local menu filtering, inline regex builder, evaluation bounds and remaining native acceptance |
 | [Complete interface acceptance](https://github.com/Ding-Ding-Projects/keepassxc/blob/main/docs/features/delivery/interface-completion.md) | Explicit capability inventory, evidence requirements and finite packaged smoke sequence |

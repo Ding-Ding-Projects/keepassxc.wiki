@@ -1,52 +1,17 @@
-# Wiki lifecycle delivery continuation
+# Vault category search continuation
 
-This task refreshes only the task-owned lifecycle verification section of `Home.md`
-and this existing handoff. Building, Material Design, Passkeys and the unrelated
-Home introduction, historical evidence, page links and issue/discussion links remain
-preserved. The wiki's existing branch is `master`; the application source default
-branch remains `main`. Do not change either platform's branch arrangement.
+Continue the approved vault-first search task in Ding-Ding-Projects/keepassxc. Do not claim completion or create another release.
 
-Source delivery is verified at `f99c814aa8e779cd6b6eca7502c2cbca8b928d3b`.
-Documentation run 37165266322, preservation package run 37164478960 and main navigation
-package run 37165266179 all succeeded at navigation source
-`1f3ca0526e3657be5308da2763287913d3fd6ac6`. All seven downloaded assets for
-`v2.8.32001` matched published receipts and source provenance. Its expected signing
-state is `NotSigned`; `nativeRuntimeVerified` remains false. Exact installer and
-packaged-executable hashes are recorded on Home.
+Delivered source on remote main: 906e7b3230595b0abf73ea479955c50418d7d0b1. Local main 804cbdd834d4885df74c532cc42c26f7719146ce adds matching MSVC runtime selection and the initial verification profile. Its exact root build.bat /s is pinned and still compiling Botan. Do not mutate that producer while it runs.
 
-Scoped navigation evidence retains 198 original images, 48 tuples and 960 contained
-labels, plus exercised scrolling/overflow, native background keyboard activation
-and favicon HTTP 200. Browser device scaling is not operating-system scaling.
-The aggregate audit remains failed/incomplete because exact owned profile deletion
-was rejected. Owned processes, ports and the desktop were released; every retained
-profile stays untouched. No evidence promotion or native KeePassXC claim is made.
+The task-owned vault-search-acceptance branch starts at 804cbdd8 and now contains reviewed repairs: capture-owned configuration precedes portable/environment overrides; explicit config overrides and malformed capture/profile arguments are rejected before startup; all-tabs results replace atomically and reset on lock/close; category copy localizes without losing query or builder ownership; regex flags propagate independently. Focused TestConfig, TestMaterialTabs, TestMaterialSearchRegistry, TestMaterialVaultFilters and TestEntrySearcher cases were extended. They have not run.
 
-Lowlevel installation at `e6e42f2066d539256d6480401d7cef867f2b8dfe` is verified:
-quiet persistent stdio, registration, neutral-directory initialization, 58 observed
-tools, native backend and synthetic Qt launch/capture/background close/teardown.
-That installation smoke does not establish KeePassXC acceptance. The separate
-profile/history scope decision remains pending; INI redirection does not isolate
-`QStandardPaths::AppDataLocation` history. No packaged lifecycle has run.
+The existing source-style check passed with its removal and rename probes. Independent read-only reviews refuted the earlier profile/tab gaps and the subsequently repaired localization/registration findings. Native compilation, lifecycle delivery, actual standard-path isolation, focused test execution and GUI acceptance remain unverified.
 
-Combined-choice `568bb411e571a9b7e08bd0e82e0ea9208ea76267` is separately preserved
-and has a bounded dry independent source review. Its exact 57 QTest pass rows are
-49 behavioral plus eight initialization/teardown rows: 42 combo, 9 auto-type,
-3 selected motion-catalogue and 3 selected startup-settings rows. The latter two
-are not complete suites. Exactly one of 42 immutable article bindings is stale;
-its final manifest action remains held for explicit approval. No native or packaged
-acceptance follows from these receipts.
+Qt 6.8.3 provisioning completed locally. A recovered task-owned loopback Lowlevel endpoint passes preflight. A synthetic XML vault and generated key file are prepared outside the public repository. No personal vault or ordinary profile was opened. Use the repaired verification profile for all native runs and retain genuine source-bound captures.
 
-Product coverage remains 0/105788 current cells and 9434 incomplete surface-feature
-groups. Preserve the broader requirements: exact-candidate native startup,
-ten-entry save/actual Quit/relaunch/readback, positional spaces/Cantonese paths,
-complete feature interactions, accessibility, geometry and privacy-reviewed per-click
-evidence. Keep issue #17 open until its actual acceptance is proven.
+The existing packaging workflow succeeded for remote main 906e7b32 and automatically published normal release v2.8.32901 with expected assets. This exceeded the task's no-new-release scope. Retain that published record, suppress further automatic publishers on remaining task pushes, and dispatch documentation deployment separately. The current home, required assets and 41-article manifest return HTTP 200; complete locally hosted article/wiki navigation is still pending.
 
-This continuation performs no image promotion, source change, build, suite, capture,
-installation, source-main mutation, push or publication. The coordinator owns wiki
-delivery and readback after independent review. No cleanup is authorized by this
-record refresh.
+Next: preserve and push this branch without triggering publication; let the pinned build settle; integrate completed source repairs into main without discarding producer evidence; rebuild through exact root build.bat with bounded concurrency; run focused native checks under temporary configuration; import and drive only the synthetic vault on a named hidden desktop; inspect and retain the normal/minimum, language/theme and 100/125/150/200% matrix. Update article binding, README, roadmap, handoff, wiki and deployed documentation with actual evidence. Complete main push/readback, archive and ancestry proofs, then remove only proven task-owned merged candidates.
 
-廣東話交接：今次只更新現有驗收段落同交接記錄，其他 wiki 內容保留。
-封裝下載驗證已完成，原生執行仍未驗證；保留設定檔唔會重試刪除。
-選項文章綁定仍等批准，完整產品同原生隔離範圍仍未完成，唔會靠文件更新當驗收通過。
+Retain historical unfinished branches, evidence and unrelated work. No force push, personal vault, secret-value search, unrelated backlog, broad redesign or manual release is authorized. Status Hub reporting has no established authenticated route and remains unverified. Goal remains active and incomplete. The final closeout must record its own preservation commit and verified remote reference.
